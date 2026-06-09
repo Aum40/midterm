@@ -1,10 +1,10 @@
 import { Outlet } from 'react-router';
-import Header from './Header';
+// import Header from './Header';
 
 export default function RootLayout() {
   return (
     <>
-      <Header />
+      {/* <Header /> */}
 
       <main className=' p-4'>
         <Outlet />
